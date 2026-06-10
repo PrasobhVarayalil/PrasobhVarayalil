@@ -146,18 +146,29 @@ const prasobh = {
 
 ---
 
-## 📊 GitHub Stats
+## 📊 Skills at a Glance
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=prasobhvn&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true"/>
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=prasobhvn&layout=compact&langs_count=8&theme=tokyonight&hide_border=true"/>
+| Skill | Proficiency |
+|-------|-------------|
+| ⚛️ **React.js** | ████████████████████ 95% |
+| 🐘 **Laravel / PHP** | ██████████████████░░ 88% |
+| 🎨 **HTML5 / CSS3 / SCSS** | ████████████████████ 95% |
+| 🟨 **JavaScript ES6+** | ██████████████████░░ 90% |
+| 🗄️ **MySQL / PostgreSQL** | ████████████████░░░░ 80% |
+| 🔗 **REST API Design** | ██████████████████░░ 88% |
+| 🛡️ **Penetration Testing** | ██████████████░░░░░░ 75% |
+| 🔧 **Git / Agile / Scrum** | ████████████████████ 90% |
 
 </div>
 
 <div align="center">
 
-[![GitHub Streak](https://streak-stats.demolab.com/?user=prasobhvn&theme=tokyonight&hide_border=true)](https://git.io/streak-stats)
+![React](https://img.shields.io/badge/React.js-4%2B%20Years-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Laravel](https://img.shields.io/badge/Laravel-4%2B%20Years-FF2D20?style=flat-square&logo=laravel&logoColor=white)
+![Full Stack](https://img.shields.io/badge/Full%20Stack-ERP%20%2F%20CRM%20%2F%20MLM-7C3AED?style=flat-square)
+![Security](https://img.shields.io/badge/Security-CPT%20Certified-DC143C?style=flat-square)
 
 </div>
 
