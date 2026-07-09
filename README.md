@@ -29,7 +29,7 @@
 ```yaml
 name: Prasobh Varayalil
 role: Senior Full Stack Developer
-experience: 4+ years
+experience: 5+ years
 location: Kozhikode, Kerala, India 🇮🇳
 focus: React.js · Laravel · ERP/CRM Platforms · Security
 
@@ -215,8 +215,8 @@ npm install && npm start
 
 <div align="center">
 
-![React](https://img.shields.io/badge/React.js-4%2B%20Years-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Laravel](https://img.shields.io/badge/Laravel-4%2B%20Years-FF2D20?style=flat-square&logo=laravel&logoColor=white)
+![React](https://img.shields.io/badge/React.js-5%2B%20Years-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Laravel](https://img.shields.io/badge/Laravel-5%2B%20Years-FF2D20?style=flat-square&logo=laravel&logoColor=white)
 ![Diet Elite](https://img.shields.io/badge/Portfolio-Diet%20Elite%20Web%20%2B%20Mobile-227014?style=flat-square)
 ![Full Stack](https://img.shields.io/badge/Full%20Stack-ERP%20%2F%20CRM%20%2F%20MLM-7C3AED?style=flat-square)
 ![Security](https://img.shields.io/badge/Security-CPT%20Certified-DC143C?style=flat-square)
